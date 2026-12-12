@@ -4,7 +4,7 @@ import java.lang.reflect.Type;
 import java.util.*;
 
 class Test {
-    public static void testify(java.util.Object actual, java.util.Object expected, Type type, String testName) {
+    public static void testify(Object actual, Object expected, Type type, String testName) {
         boolean isEqual = compare(actual, expected);
 
         if (isEqual) {
